@@ -45,7 +45,7 @@ const nextConfig = {
     loader: 'custom',
     loaderFile: './src/lib/imagekit-loader.ts',
   },
-  serverExternalPackages: ['mongoose', 'bcryptjs', 'sanitize-html'],
+  serverExternalPackages: ['mongoose', 'bcryptjs'],
   turbopack: { root: process.cwd() },
   async headers() {
     return [
